@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e9edf1;
+  padding: 30px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
+
+.date {
+  color: gray;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.delete {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+}
+
+.pagination {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.pagination button {
+  margin: 5px;
+  padding: 8px 14px;
+  border-radius: 50%;
+  border: none;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #888;
+  color: white;
+}
